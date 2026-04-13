@@ -1,12 +1,10 @@
 {
-  "extends": "@tsconfig/node-ts/tsconfig.json",
+  "extends": "@tsconfig/node-lts/tsconfig.json",
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src",
-    "composite": true
+    "composite": true,
   },
-  "references": [
-    { "path": "../engine" }
-  ],
-  "include": ["src/**/*"]
+  "references": [{ "path": "../engine" }],
+  "include": ["src/**/*"],
 }

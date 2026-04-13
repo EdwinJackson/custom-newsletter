@@ -3,7 +3,7 @@
   "private": true,
   "packageManager": "pnpm@10.11.1",
   "devDependencies": {
-    "@tsconfig/node-ts": "latest",
+    "@tsconfig/node-lts": "latest",
     "typescript": "6.0.2"
   }
 }
