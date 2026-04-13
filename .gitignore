@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# TypeScript build output
+dist/
+lib/*/dist/
+
+# Test output
+lib/test/.test-output/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Terraform
+lib/infra/.terraform/
+lib/infra/.terraform.lock.hcl
+lib/infra/terraform.tfstate
+lib/infra/terraform.tfstate.backup
+lib/infra/*.tfplan
+
+# Pulumi
+lib/infra/.pulumi/
+
+# Lambda zip
+*.zip
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

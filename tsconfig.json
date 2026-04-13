@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    { "path": "lib/engine" },
+    { "path": "lib/infra" },
+    { "path": "lib/test" }
+  ]
+}

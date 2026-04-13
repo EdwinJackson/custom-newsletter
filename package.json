@@ -1,0 +1,9 @@
+{
+  "name": "custom-newsletter",
+  "private": true,
+  "packageManager": "pnpm@10.11.1",
+  "devDependencies": {
+    "@tsconfig/node-ts": "latest",
+    "typescript": "6.0.2"
+  }
+}

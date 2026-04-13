@@ -1,0 +1,15 @@
+{
+  "name": "@custom-newsletter/test",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "test": "ts-node src/test-local.ts",
+    "test:dry": "ts-node src/test-local.ts --dry-run"
+  },
+  "dependencies": {
+    "@custom-newsletter/engine": "workspace:*"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.0"
+  }
+}
