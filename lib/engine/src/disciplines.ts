@@ -2,6 +2,7 @@ export interface Discipline {
   id: string;
   label: string;
   tags: string[];
+  title: string;
   topics: string[];
 }
 
@@ -10,6 +11,7 @@ export const DISCIPLINES: Record<string, Discipline> = {
     id: "web_frontend",
     label: "Web — Front End",
     tags: ["frontend", "react", "typescript", "css", "web"],
+    title: "The Wilds",
     topics: [
       "React, Angular, Vue, Svelte, Solid",
       "TypeScript, ECMAScript, JavaScript",
@@ -52,6 +54,7 @@ export const DISCIPLINES: Record<string, Discipline> = {
     id: "data_engineering",
     label: "Data Engineering",
     tags: ["data", "etl", "snowflake", "dbt", "spark", "pipelines"],
+    title: "The Pipeline",
     topics: [
       "Data Pipelines and ETL/ELT patterns",
       "Data Warehousing (Snowflake, BigQuery, Redshift, Databricks)",
@@ -76,7 +79,15 @@ export const DISCIPLINES: Record<string, Discipline> = {
   cloud_devops: {
     id: "cloud_devops",
     label: "Cloud Engineering / DevOps",
-    tags: ["devops", "aws", "kubernetes", "terraform", "cicd", "platform-engineering"],
+    tags: [
+      "devops",
+      "aws",
+      "kubernetes",
+      "terraform",
+      "cicd",
+      "platform-engineering",
+    ],
+    title: "Cloud 9",
     topics: [
       "CI/CD Pipelines (GitHub Actions, GitLab CI, Jenkins, Buildkite, CircleCI)",
       "Infrastructure as Code (Terraform, Pulumi, OpenTofu, CDK)",
@@ -103,7 +114,15 @@ export const DISCIPLINES: Record<string, Discipline> = {
   quality_engineering: {
     id: "quality_engineering",
     label: "Quality Engineering (QA Automation)",
-    tags: ["qa", "testing", "playwright", "cypress", "automation", "shift-left"],
+    tags: [
+      "qa",
+      "testing",
+      "playwright",
+      "cypress",
+      "automation",
+      "shift-left",
+    ],
+    title: "The Lab",
     topics: [
       "Test Strategy & Planning and Shift-Left Testing",
       "Unit Testing (Jest, Vitest, JUnit, pytest, Go testing)",
@@ -129,6 +148,7 @@ export const DISCIPLINES: Record<string, Discipline> = {
     id: "ios",
     label: "iOS Development",
     tags: ["ios", "swift", "swiftui", "xcode", "apple"],
+    title: "Let Tim Cook",
     topics: [
       "Swift language updates and proposals (Swift Evolution)",
       "SwiftUI — new APIs, performance, layout system",
@@ -157,6 +177,7 @@ export const DISCIPLINES: Record<string, Discipline> = {
     id: "android",
     label: "Android Development",
     tags: ["android", "kotlin", "jetpack-compose", "gradle", "google"],
+    title: "Half Human",
     topics: [
       "Kotlin language updates and coroutines",
       "Jetpack Compose — new APIs, performance, interop with Views",

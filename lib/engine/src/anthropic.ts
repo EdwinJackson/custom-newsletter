@@ -1,7 +1,11 @@
 import Anthropic from "@anthropic-ai/sdk";
 
-// ─── Claude Haiku MDX Formatter ───────────────────────────────────────────────
-
+/**
+ * Claude Haiku MDX Formatter
+ * @param formatPrompt - The formatted prompt from templates/format/base.njk
+ * @param apiKey - ANTHROPIC_API_KEY environment variable
+ * @returns the result of the API call for claude Haiku
+ */
 export async function formatWithClaude(
   formatPrompt: string,
   apiKey: string = process.env.ANTHROPIC_API_KEY!,
